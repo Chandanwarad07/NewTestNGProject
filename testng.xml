@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Master Suite">
+
+    <listeners>
+        <listener class-name="utilities.ExtentReportManager"/>
+    </listeners>
+
+    <test name="Functional Tests">
+        <parameter name="browser" value="chrome"/>
+        
+        <classes>
+            <class name="testCase.TC001_LoginTest"/>
+        </classes>
+    </test>
+
+</suite>

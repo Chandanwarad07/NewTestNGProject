@@ -1,0 +1,10 @@
+21:31:20.931 [main] DEBUG testCase.BaseClass - Clicked on Register link
+21:31:20.951 [main] DEBUG testCase.BaseClass - Entering first name
+21:31:21.152 [main] INFO  testCase.BaseClass - Entering last name
+21:31:21.510 [main] DEBUG testCase.BaseClass - Generated random email: john1761926481303@gmail.com
+21:31:21.510 [main] DEBUG testCase.BaseClass - Entering phone number
+21:31:21.680 [main] DEBUG testCase.BaseClass - Entering password
+21:31:23.868 [main] INFO  testCase.BaseClass - Validating confirmation message...
+21:31:23.936 [main] INFO  testCase.BaseClass - ? Account registration test passed successfully!
+21:31:23.936 [main] INFO  testCase.BaseClass - ******** Finished TC001_AccountRegistrationTest ********
+21:31:23.962 [main] INFO  testCase.BaseClass - Closing the browser
